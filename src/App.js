@@ -6,6 +6,7 @@ import CartPage from './Components/CartPage';
 import store from './Components/Store/Store';
 import React from 'react';
 import { Provider } from 'react-redux'
+import FeatureTestPage from './Components/FeatureTestPage';
 
 function App() {
   return (
@@ -21,6 +22,9 @@ function App() {
             } />
             <Route path="/Cartpage" element={
               <CartPage />
+            } />
+            <Route path="/FeatureTestPage" element={
+              <FeatureTestPage />
             } />
           </Routes>
         </BrowserRouter>
