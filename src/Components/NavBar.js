@@ -15,6 +15,7 @@ function NavBar() {
       <span className='flex justify-start items-center font-bold '>
         <Link className='m-3 hover:text-gray-500' to="/">Home</Link>
         <Link className='m-3 hover:text-gray-500' to="/Cartpage"> Cart</Link>
+        <Link className='m-3 hover:text-gray-500' to="/FeatureTestPage"> Feature</Link>
       </span>
 
       <span className='flex justify-center font-bold text-lg items-center w-[100%]'>FreshMan's Lab Store</span>
